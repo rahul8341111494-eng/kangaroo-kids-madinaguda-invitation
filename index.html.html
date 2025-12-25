@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Review & Download</title>
+  <style>
+    body { font-family: Arial; text-align: center; padding: 40px; }
+    button {
+      padding: 14px 22px;
+      font-size: 18px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+    .review { background: #0a7cff; color: #fff; }
+    .download { background: #28a745; color: #fff; display: none; }
+  </style>
+</head>
+<body>
+
+  <h2>⭐ Support us with a 5-star review — your PDF will open right after you submit it.</h2>
+
+  <button class="review"
+    onclick="window.open('https://g.page/r/CaZkEWQdPCnZEBM/review','_blank')">
+    Click here to give rating
+  </button>
+
+  <br><br>
+
+  <button class="download" id="downloadBtn"
+    onclick="window.location.href='https://www.pdffiller.com/s/F5Pr1PFV'">
+    ✅ I’ve submitted my review – Download PDF
+  </button>
+
+  <script>
+    setTimeout(() => {
+      document.getElementById('downloadBtn').style.display = 'inline-block';
+    }, 20000); // show button after 20 sec
+  </script>
+
+  <p style="margin-top:15px;font-size:14px;">
+    After submitting your review, click the green button to download.
+  </p>
+
+</body>
+</html>
